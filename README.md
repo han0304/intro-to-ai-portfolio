@@ -26,7 +26,7 @@ A curated portfolio of applied machine learning and deep learning projects devel
 ├── .gitignore
 └── README.md
 
-Project Summaries
+##Project Summaries
 1. Skin Lesion Image Classification (01-skin-lesion-classification/)
 Objective: Classify dermoscopic skin lesion images into diagnostic categories based on the HAM10000 dataset (aligned with UN SDG 3: Good Health and Well-Being).
 
