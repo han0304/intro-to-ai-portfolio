@@ -12,8 +12,6 @@ A curated portfolio of applied machine learning and deep learning projects devel
 | **Playing Card Suit Detection** | Real-time object detection (`clubs`, `diamonds`, `hearts`, `spades`) | PyTorch, YOLOv7, Gradio | [Hugging Face Space](https://huggingface.co/spaces/han1624/poker-card) |
 | **Pixel Farmer (Apple Catcher)** | AI-assisted browser mini-game prototype | Google AI Studio (Vibe Coding) | *See report in `05-pixel-farmer-game/`* |
 
----
-
 ## Repository Structure
 
 ```text
